@@ -8,11 +8,11 @@ environment:
   flutter: ">=3.44.0"
 
 dependencies:
-  code_assets: ^1.0.0
+  code_assets: ^2.2.0
   flutter:
     sdk: flutter
   hooks: ^2.0.2
-  native_toolchain_rust: ^1.0.4+0
+  native_toolchain_rust: ^1.1.1
   plugin_platform_interface: ^2.0.2
 
 dev_dependencies:
